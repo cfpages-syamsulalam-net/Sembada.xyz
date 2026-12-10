@@ -1,0 +1,16 @@
+url,rel,score,verdict,failing
+/sembada-app/,sembada-app/index.html,58,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;structured_data
+/stitch/produk_cellustone/code,stitch/produk_cellustone/code.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/stitch/produk_cnc_ornament/code,stitch/produk_cnc_ornament/code.html,50,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data;images_alt
+/stitch/produk_cubicle_toilet/code,stitch/produk_cubicle_toilet/code.html,56,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;meta_description;structured_data
+/stitch/produk_laboratorium_cabinet/code,stitch/produk_laboratorium_cabinet/code.html,50,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data;images_alt
+/stitch/produk_movable_door/code,stitch/produk_movable_door/code.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/stitch/produk_office_cubicle/code,stitch/produk_office_cubicle/code.html,54,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;meta_description;structured_data;images_alt
+/stitch/produk_portable_toilet/code,stitch/produk_portable_toilet/code.html,54,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;meta_description;structured_data;images_alt
+/stitch/sembada_batu_beling_beranda_final_polished/code,stitch/sembada_batu_beling_beranda_final_polished/code.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/stitch/sembada_batu_beling_beranda_synced_gold_effect/code,stitch/sembada_batu_beling_beranda_synced_gold_effect/code.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/stitch/sembada_batu_beling_hubungi_kami/code,stitch/sembada_batu_beling_hubungi_kami/code.html,54,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;meta_description;structured_data;images_alt
+/stitch/sembada_batu_beling_pengetahuan_produk/code,stitch/sembada_batu_beling_pengetahuan_produk/code.html,56,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;meta_description;structured_data
+/stitch/sembada_batu_beling_portofolio/code,stitch/sembada_batu_beling_portofolio/code.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
+/stitch/sembada_batu_beling_tentang_kami_final_style/code,stitch/sembada_batu_beling_tentang_kami_final_style/code.html,56,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;meta_description;structured_data
+/stitch/sembada_batu_beling_tentang_kami_synced_navbar/code,stitch/sembada_batu_beling_tentang_kami_synced_navbar/code.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data

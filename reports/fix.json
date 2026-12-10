@@ -1,0 +1,228 @@
+{
+  "site": "",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/sembada-app/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/produk_cellustone/code",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/produk_cnc_ornament/code",
+      "score": 50,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/stitch/produk_cubicle_toilet/code",
+      "score": 56,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/produk_laboratorium_cabinet/code",
+      "score": 50,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/stitch/produk_movable_door/code",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/produk_office_cubicle/code",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/stitch/produk_portable_toilet/code",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_beranda_final_polished/code",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_beranda_synced_gold_effect/code",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_hubungi_kami/code",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "structured_data",
+        "images_alt"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_pengetahuan_produk/code",
+      "score": 56,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_portofolio/code",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_tentang_kami_final_style/code",
+      "score": 56,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/stitch/sembada_batu_beling_tentang_kami_synced_navbar/code",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
